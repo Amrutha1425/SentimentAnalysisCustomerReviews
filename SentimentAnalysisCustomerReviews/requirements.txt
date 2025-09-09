@@ -1,0 +1,6 @@
+httpx
+parsel
+textblob
+matplotlib
+seaborn
+pandas
